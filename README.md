@@ -1,5 +1,5 @@
-<img src="./Aesthetic Twitter Header.png" alt="Developer GIF" width="1000"/>
-
+<!-- <img src="./Aesthetic Twitter Header.png" alt="Developer GIF" width="1000"/> -->
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=gunjanghate&theme=0)](https://git-wrapped.com/profiles/gunjanghate)
 # Hello there, 
 <div>
   
